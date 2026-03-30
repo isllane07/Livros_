@@ -1,49 +1,11 @@
-📚 App de Lista de Livros
+# Sample Snack app
 
-Um aplicativo em React Native para organizar, visualizar e acompanhar o progresso de leitura dos seus livros.
+Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
 
-✨ Funcionalidades
-📖 Listagem de livros com capa, título e autor
-🏷️ Status de leitura:
-Lido
-Lendo
-Quero ler
-📊 Barra de progresso para livros em andamento
-🔍 Tela de detalhes (via navegação)
-🧠 Sobre o projeto
+When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
 
-Este app funciona como uma estante virtual, permitindo que o usuário acompanhe sua jornada de leitura de forma simples e visual.
+All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
 
-Cada livro possui:
+If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
 
-Título
-Autor
-Ano
-Gênero
-Sinopse
-Status de leitura
-Progresso (quando aplicável)
-
-
-🚀 Tecnologias utilizadas
-React Native
-JavaScript (ES6+)
-FlatList para renderização eficiente
-React Navigation
-
-📂 Estrutura básica
-📁 src
- ├── ListaLivros.js
- ├── DetalhesLivros.js
- └── assets/
-▶️ Como rodar o projeto
-Instale as dependências:
-npm install
-Execute o projeto:
-npx expo start
-
-📌 Melhorias futuras
-🔎 Filtro por gênero ou status
-❤️ Favoritar livros
-☁️ Integração com banco de dados
-⭐ Sistema de avaliação
+Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
